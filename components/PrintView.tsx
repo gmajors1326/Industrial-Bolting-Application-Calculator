@@ -2,6 +2,7 @@
 
 import { StudSize, Lubricant } from '@/lib/schema';
 import { formatClampLoad } from '@/lib/tension';
+import { getNutSizes } from '@/lib/nutSizes';
 
 interface PrintViewProps {
   studSize: StudSize | null;
@@ -24,6 +25,8 @@ export default function PrintView({
   source,
   timestamp,
 }: PrintViewProps) {
+  const nutSizes = studSize ? getNutSizes(studSize.key) : null;
+
   return (
     <div className="print-view bg-white p-8 max-w-4xl mx-auto">
       <style jsx>{`
@@ -62,6 +65,18 @@ export default function PrintView({
             <div>
               <span className="font-semibold">Yield %:</span> {yieldPercent}%
             </div>
+            {nutSizes && (
+              <>
+                <div>
+                  <span className="font-semibold">Regular Hex Nut:</span>{' '}
+                  {nutSizes.regularHex}
+                </div>
+                <div>
+                  <span className="font-semibold">Heavy Hex Nut:</span>{' '}
+                  {nutSizes.heavyHex}
+                </div>
+              </>
+            )}
             <div>
               <span className="font-semibold">Lubricant:</span>{' '}
               {lubricant?.display || '—'}
@@ -140,7 +155,7 @@ export default function PrintView({
         {/* Footer */}
         <div className="text-center text-xs text-gray-600 border-t border-gray-600 pt-3">
           <p>Source: {source}</p>
-          <p className="mt-1">The Torq King - Industrial Torque Calculator</p>
+          <p className="mt-1">The Torq King - Bolt Load Calculator</p>
         </div>
       </div>
     </div>

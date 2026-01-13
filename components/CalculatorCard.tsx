@@ -5,7 +5,8 @@ import { StudSize, Lubricant, TorqueTableData } from '@/lib/schema';
 import { getTorqueFtLbs } from '@/lib/torque';
 import { ftLbsToNm } from '@/lib/units';
 import { formatTorque } from '@/lib/format';
-import { calculateClampLoad } from '@/lib/tension';
+import { calculateClampLoad, formatClampLoad } from '@/lib/tension';
+import { getNutSizes } from '@/lib/nutSizes';
 import InputsPanel from './InputsPanel';
 import ResultsPanel from './ResultsPanel';
 import AssumptionsPanel from './AssumptionsPanel';
@@ -69,12 +70,15 @@ export default function CalculatorCard({
     const studSizeDisplay = studSizes.find((s) => s.key === selectedStudSize)?.display || selectedStudSize;
     const lubricantDisplay = selectedLubricantData?.display || selectedLubricant;
     const fValue = selectedLubricantData?.f || 0;
+    const nutSizes = getNutSizes(selectedStudSize);
+    const tempLimit = selectedLubricantData?.tempLimitF ? `${selectedLubricantData.tempLimitF}°F` : 'N/A';
 
-    const resultText = `TORQUE CALCULATOR RESULTS
+    const resultText = `THE TORQ KING RESULTS
 ========================
 Bolt/Stud Size: ${studSizeDisplay}
-Lubricant: ${lubricantDisplay}
+${nutSizes ? `Regular Hex Nut: ${nutSizes.regularHex}\nHeavy Hex Nut: ${nutSizes.heavyHex}\n` : ''}Lubricant: ${lubricantDisplay}
 Coefficient of Friction (f): ${fValue.toFixed(3)}
+Temperature Limit: ${tempLimit}
 Target Yield: ${yieldPercent}%
 
 Torque Value: ${formatTorque(torqueFtLbs, 'ft-lbs', 0)}
@@ -112,7 +116,7 @@ ASSUMPTIONS:
         <div className="no-print fixed top-4 right-4 z-50">
           <button
             onClick={() => setShowPrintView(false)}
-            className="bg-gray-800 text-white px-4 py-2 rounded-lg font-semibold hover:bg-gray-900 shadow-lg"
+            className="bg-gray-300 text-white px-4 py-2 rounded-lg font-semibold hover:bg-gray-400 active:bg-gray-500 shadow-lg transition-all duration-200 transform hover:-translate-y-0.5"
           >
             Close Print View
           </button>

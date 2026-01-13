@@ -1,11 +1,11 @@
 export default function AssumptionsPanel() {
   return (
-    <div className="bg-white rounded-lg shadow-md p-6 space-y-4">
-      <h2 className="text-xl font-bold text-gray-900 border-b pb-2">
+    <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6 space-y-4">
+      <h2 className="text-xl font-bold text-gray-900 dark:text-white border-b pb-2 border-gray-300 dark:border-gray-600">
         Assumptions & Notes
       </h2>
 
-      <div className="space-y-3 text-sm text-gray-700">
+      <div className="space-y-3 text-sm text-gray-700 dark:text-gray-300">
         <div>
           <p className="font-semibold mb-1">Thread Specifications:</p>
           <ul className="list-disc list-inside ml-2 space-y-1">

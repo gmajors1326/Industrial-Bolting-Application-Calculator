@@ -79,7 +79,7 @@ export default function TtCardUnified({ ttCardData }: TtCardUnifiedProps) {
         {/* Left Column: Stud Size, Nut Sizes, Tool Model */}
         <div className="lg:col-span-1 space-y-6">
           {/* Stud Size Selection */}
-          <div className="bg-white rounded-lg shadow-md p-6">
+          <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6">
             <div className="bg-blue-600 text-white px-4 py-2 rounded-t-lg -mx-6 -mt-6 mb-4">
               <h2 className="text-lg font-bold">STUD SIZE</h2>
             </div>
@@ -93,7 +93,7 @@ export default function TtCardUnified({ ttCardData }: TtCardUnifiedProps) {
                   const newSize = e.target.value;
                   setSelectedStudSize(newSize);
                 }}
-                className="w-full px-10 py-4 border-2 border-blue-600 rounded-lg text-xl font-bold text-center bg-white focus:ring-2 focus:ring-blue-500 focus:border-blue-500 appearance-none cursor-pointer"
+                className="w-full px-10 py-4 border-2 border-blue-600 dark:border-blue-400 rounded-lg text-xl font-bold text-center bg-white dark:bg-gray-800 text-gray-900 dark:text-white focus:ring-2 focus:ring-blue-500 focus:border-blue-500 appearance-none cursor-pointer"
               >
                 {studSizeKeys.map((size) => (
                   <option key={size} value={size}>
@@ -106,7 +106,7 @@ export default function TtCardUnified({ ttCardData }: TtCardUnifiedProps) {
               </div>
             </div>
             <div className="mt-4 bg-blue-50 border-2 border-blue-200 rounded-lg p-3 text-center">
-              <div className="text-sm text-gray-600 mb-1">Yield Strength</div>
+              <div className="text-sm text-gray-600 dark:text-gray-300 mb-1">Yield Strength</div>
               <input
                 type="number"
                 min="10"
@@ -119,36 +119,36 @@ export default function TtCardUnified({ ttCardData }: TtCardUnifiedProps) {
                     setYieldPercent(value);
                   }
                 }}
-                className="text-xl font-bold text-blue-900 bg-transparent border-none text-center w-20 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded"
+                className="text-xl font-bold text-blue-900 dark:text-blue-200 bg-transparent border-none text-center w-20 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded"
               />
-              <span className="text-xl font-bold text-blue-900">%</span>
+              <span className="text-xl font-bold text-blue-900 dark:text-blue-200">%</span>
             </div>
           </div>
 
           {/* Nut Size Across Flats */}
           {studData ? (
             <>
-              <div className="bg-white rounded-lg shadow-md p-6">
+              <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6">
                 <div className="bg-blue-600 text-white px-4 py-2 rounded-t-lg -mx-6 -mt-6 mb-4">
-                  <h2 className="text-lg font-bold">NUT SIZE ACROSS FLAT</h2>
+                  <h2 className="text-lg font-bold text-white">NUT SIZE ACROSS FLAT</h2>
                 </div>
                 <div className="space-y-4">
                   <div className="bg-pink-50 border-2 border-pink-200 rounded-lg p-4">
-                    <div className="text-sm font-semibold text-gray-700 mb-2">
+                    <div className="text-sm font-semibold text-gray-700 dark:text-white mb-2">
                       REGULAR HEX SIZE
                     </div>
-                    <div className="bg-white border-2 border-gray-300 rounded-lg p-3 text-center">
-                      <div className="text-2xl font-bold text-gray-900">
+                    <div className="bg-white dark:bg-gray-800 border-2 border-gray-300 dark:border-gray-600 rounded-lg p-3 text-center text-gray-900 dark:text-white">
+                      <div className="text-2xl font-bold text-gray-900 dark:text-white">
                         {studData.nutAcrossFlats?.regularHex || '—'}
                       </div>
                     </div>
                   </div>
                   <div className="bg-pink-50 border-2 border-pink-200 rounded-lg p-4">
-                    <div className="text-sm font-semibold text-gray-700 mb-2">
+                    <div className="text-sm font-semibold text-gray-700 dark:text-white mb-2">
                       HEAVY HEX SIZE
                     </div>
-                    <div className="bg-white border-2 border-gray-300 rounded-lg p-3 text-center">
-                      <div className="text-2xl font-bold text-gray-900">
+                    <div className="bg-white dark:bg-gray-800 border-2 border-gray-300 dark:border-gray-600 rounded-lg p-3 text-center text-gray-900 dark:text-white">
+                      <div className="text-2xl font-bold text-gray-900 dark:text-white">
                         {studData.nutAcrossFlats?.heavyHex || '—'}
                       </div>
                     </div>
@@ -157,17 +157,17 @@ export default function TtCardUnified({ ttCardData }: TtCardUnifiedProps) {
               </div>
 
               {/* Tool Model */}
-              <div className="bg-white rounded-lg shadow-md p-6">
+              <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6">
                 <div className="bg-blue-600 text-white px-4 py-2 rounded-t-lg -mx-6 -mt-6 mb-4">
                   <h2 className="text-lg font-bold">QUINN TITAN TOOL MODEL</h2>
                 </div>
                 <div className="bg-pink-50 border-2 border-pink-200 rounded-lg p-4">
                   <div className="bg-white border-2 border-gray-300 rounded-lg p-3 text-center mb-2">
-                    <div className="text-2xl font-bold text-gray-900">
+                    <div className="text-2xl font-bold text-gray-900 dark:text-white">
                       {studData.toolModel || '—'}
                     </div>
                   </div>
-                  <div className="text-sm font-semibold text-gray-700 text-center">
+                  <div className="text-sm font-semibold text-gray-700 dark:text-white text-center">
                     LOW PROFILE TOOL
                   </div>
                 </div>
@@ -184,7 +184,7 @@ export default function TtCardUnified({ ttCardData }: TtCardUnifiedProps) {
 
         {/* Right Column: Torque Values Table */}
         <div className="lg:col-span-2">
-          <div className="bg-white rounded-lg shadow-md p-6">
+          <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6">
             <div className="bg-blue-600 text-white px-4 py-2 rounded-t-lg -mx-6 -mt-6 mb-6">
               <h2 className="text-lg font-bold">QUINN TITAN TOOLS LUBRICANT*</h2>
             </div>
@@ -202,7 +202,7 @@ export default function TtCardUnified({ ttCardData }: TtCardUnifiedProps) {
                 <div className="mb-6">
                   <label
                     htmlFor="lubricant-select"
-                    className="block text-sm font-semibold text-gray-700 mb-2"
+                    className="block text-sm font-semibold text-gray-700 dark:text-white mb-2"
                   >
                     Select Lubricant:
                   </label>
@@ -210,7 +210,7 @@ export default function TtCardUnified({ ttCardData }: TtCardUnifiedProps) {
                     id="lubricant-select"
                     value={selectedLubricant}
                     onChange={(e) => setSelectedLubricant(e.target.value)}
-                    className="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 bg-white text-gray-900 text-lg"
+                    className="w-full px-4 py-3 border-2 border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 bg-white dark:bg-gray-700 text-gray-900 dark:text-white text-lg"
                   >
                     {availableLubricants.map((lub) => (
                       <option key={lub.key} value={lub.key}>
@@ -225,17 +225,17 @@ export default function TtCardUnified({ ttCardData }: TtCardUnifiedProps) {
                   <div className="space-y-4 mb-6">
                     <div className="bg-blue-50 border-2 border-blue-200 rounded-lg p-6">
                       <div className="text-center">
-                        <div className="text-sm text-gray-600 mb-2">
+                        <div className="text-sm text-gray-600 dark:text-gray-300 mb-2">
                           Selected Lubricant: {getLubricantDisplayName(selectedLubricant)}
                         </div>
-                        <div className="text-4xl font-bold text-blue-900 mb-2">
+                        <div className="text-4xl font-bold text-blue-900 dark:text-blue-200 mb-2">
                           {formatTorque(selectedTorqueFtLbs, 'ft-lbs', 0)}
                         </div>
-                        <div className="text-xl text-gray-700">
+                        <div className="text-xl text-gray-700 dark:text-white">
                           {formatTorque(selectedTorqueNm!, 'N·m', 1)}
                         </div>
                         {studData.torquesByLubricant?.[selectedLubricant] && (
-                          <div className="mt-2 text-sm text-gray-600">
+                          <div className="mt-2 text-sm text-gray-600 dark:text-gray-300">
                             Coefficient of Friction: f ={' '}
                             {studData.torquesByLubricant[selectedLubricant].f.toFixed(3)}
                           </div>
@@ -257,10 +257,10 @@ export default function TtCardUnified({ ttCardData }: TtCardUnifiedProps) {
                       return clampLoad !== null ? (
                         <div className="bg-green-50 border-2 border-green-200 rounded-lg p-4">
                           <div className="text-center">
-                            <div className="text-sm text-gray-600 mb-1">
+                            <div className="text-sm text-gray-600 dark:text-gray-300 mb-1">
                               Bolt Tension (Clamp Load)
                             </div>
-                            <div className="text-2xl font-bold text-green-900">
+                            <div className="text-2xl font-bold text-green-900 dark:text-green-200">
                               {formatClampLoad(clampLoad)}
                             </div>
                             <p className="text-xs text-gray-600 mt-1">
@@ -277,17 +277,17 @@ export default function TtCardUnified({ ttCardData }: TtCardUnifiedProps) {
                 <div className="overflow-x-auto">
                   <table className="w-full border-collapse">
                     <thead>
-                      <tr className="bg-gray-100">
-                        <th className="border-2 border-gray-300 px-4 py-3 text-left font-bold text-gray-900">
+                      <tr className="bg-gray-100 dark:bg-gray-700">
+                        <th className="border-2 border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold text-gray-900 dark:text-white">
                           Lubricant
                         </th>
-                        <th className="border-2 border-gray-300 px-4 py-3 text-center font-bold text-gray-900">
+                        <th className="border-2 border-gray-300 dark:border-gray-600 px-4 py-3 text-center font-bold text-gray-900 dark:text-white">
                           f
                         </th>
-                        <th className="border-2 border-gray-300 px-4 py-3 text-center font-bold text-gray-900">
+                        <th className="border-2 border-gray-300 dark:border-gray-600 px-4 py-3 text-center font-bold text-gray-900 dark:text-white">
                           Torque (ft-lbs)
                         </th>
-                        <th className="border-2 border-gray-300 px-4 py-3 text-center font-bold text-gray-900">
+                        <th className="border-2 border-gray-300 dark:border-gray-600 px-4 py-3 text-center font-bold text-gray-900 dark:text-white">
                           Torque (N·m)
                         </th>
                       </tr>
@@ -306,20 +306,20 @@ export default function TtCardUnified({ ttCardData }: TtCardUnifiedProps) {
                             onClick={() => setSelectedLubricant(lub.key)}
                             className={`cursor-pointer transition-colors ${
                               isSelected
-                                ? 'bg-blue-100 font-bold'
-                                : 'hover:bg-gray-50'
+                                ? 'bg-blue-100 dark:bg-blue-900 font-bold'
+                                : 'hover:bg-gray-50 dark:hover:bg-gray-700'
                             }`}
                           >
-                            <td className="border-2 border-gray-300 px-4 py-3 text-gray-900">
+                            <td className="border-2 border-gray-300 dark:border-gray-600 px-4 py-3 text-gray-900 dark:text-white">
                               {getLubricantDisplayName(lub.key)}
                             </td>
-                            <td className="border-2 border-gray-300 px-4 py-3 text-center text-gray-700">
+                            <td className="border-2 border-gray-300 dark:border-gray-600 px-4 py-3 text-center text-gray-700 dark:text-gray-300">
                               {lub.f.toFixed(3)}
                             </td>
-                            <td className="border-2 border-gray-300 px-4 py-3 text-center font-semibold text-gray-900">
+                            <td className="border-2 border-gray-300 dark:border-gray-600 px-4 py-3 text-center font-semibold text-gray-900 dark:text-white">
                               {formatTorque(torqueFtLbs, 'ft-lbs', 0)}
                             </td>
-                            <td className="border-2 border-gray-300 px-4 py-3 text-center text-gray-700">
+                            <td className="border-2 border-gray-300 dark:border-gray-600 px-4 py-3 text-center text-gray-700 dark:text-gray-300">
                               {formatTorque(torqueNm, 'N·m', 1)}
                             </td>
                           </tr>
