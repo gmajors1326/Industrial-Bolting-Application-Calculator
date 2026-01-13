@@ -1,0 +1,171 @@
+'use client';
+
+import { useState, useMemo } from 'react';
+import { StudSize, Lubricant, TorqueTableData } from '@/lib/schema';
+import { getTorqueFtLbs } from '@/lib/torque';
+import { ftLbsToNm } from '@/lib/units';
+import { formatTorque } from '@/lib/format';
+import { calculateClampLoad } from '@/lib/tension';
+import InputsPanel from './InputsPanel';
+import ResultsPanel from './ResultsPanel';
+import AssumptionsPanel from './AssumptionsPanel';
+import DataTablePanel from './DataTablePanel';
+import PrintView from './PrintView';
+
+interface CalculatorCardProps {
+  studSizes: StudSize[];
+  lubricants: Lubricant[];
+  torqueTable: TorqueTableData;
+}
+
+export default function CalculatorCard({
+  studSizes,
+  lubricants,
+  torqueTable,
+}: CalculatorCardProps) {
+  const [selectedStudSize, setSelectedStudSize] = useState(
+    studSizes[0]?.key || ''
+  );
+  const [selectedLubricant, setSelectedLubricant] = useState(
+    lubricants[0]?.key || ''
+  );
+  const [yieldPercent, setYieldPercent] = useState(50);
+
+  const torqueFtLbs = useMemo(() => {
+    return getTorqueFtLbs({
+      studSize: selectedStudSize,
+      lubricantKey: selectedLubricant,
+      yieldPercent,
+      torqueTable,
+    });
+  }, [selectedStudSize, selectedLubricant, yieldPercent, torqueTable]);
+
+  const selectedLubricantData = useMemo(() => {
+    return lubricants.find((l) => l.key === selectedLubricant) || null;
+  }, [lubricants, selectedLubricant]);
+
+  const torqueNm = useMemo(() => {
+    return torqueFtLbs !== null ? ftLbsToNm(torqueFtLbs) : null;
+  }, [torqueFtLbs]);
+
+  const clampLoad = useMemo(() => {
+    return torqueFtLbs && selectedLubricantData
+      ? calculateClampLoad(torqueFtLbs, selectedStudSize, selectedLubricantData.f)
+      : null;
+  }, [torqueFtLbs, selectedStudSize, selectedLubricantData]);
+
+  const selectedStudSizeData = useMemo(() => {
+    return studSizes.find((s) => s.key === selectedStudSize) || null;
+  }, [studSizes, selectedStudSize]);
+
+  const [showPrintView, setShowPrintView] = useState(false);
+
+  const handleCopyResults = () => {
+    if (torqueFtLbs === null) {
+      return;
+    }
+
+    const torqueNm = ftLbsToNm(torqueFtLbs);
+    const studSizeDisplay = studSizes.find((s) => s.key === selectedStudSize)?.display || selectedStudSize;
+    const lubricantDisplay = selectedLubricantData?.display || selectedLubricant;
+    const fValue = selectedLubricantData?.f || 0;
+
+    const resultText = `TORQUE CALCULATOR RESULTS
+========================
+Bolt/Stud Size: ${studSizeDisplay}
+Lubricant: ${lubricantDisplay}
+Coefficient of Friction (f): ${fValue.toFixed(3)}
+Target Yield: ${yieldPercent}%
+
+Torque Value: ${formatTorque(torqueFtLbs, 'ft-lbs', 0)}
+Torque Value: ${formatTorque(torqueNm, 'N·m', 1)}
+${clampLoad !== null ? `Bolt Tension (Clamp Load): ${formatClampLoad(clampLoad)}` : ''}
+
+Table Source: ${torqueTable.source}
+Base Yield: 50% (scaled to ${yieldPercent}%)
+
+ASSUMPTIONS:
+- UNC-8 thread pitch
+- Heavy hex nut
+- Lubricant applied to threads AND nut faces
+- Values scaled from 50% base yield strength
+
+⚠️ Always verify against project specs, flange standards, and OEM procedure.`;
+
+    navigator.clipboard.writeText(resultText).catch((err) => {
+      console.error('Failed to copy results:', err);
+      alert('Failed to copy results to clipboard');
+    });
+  };
+
+  const timestamp = new Date().toLocaleString('en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit',
+  });
+
+  if (showPrintView) {
+    return (
+      <>
+        <div className="no-print fixed top-4 right-4 z-50">
+          <button
+            onClick={() => setShowPrintView(false)}
+            className="bg-gray-800 text-white px-4 py-2 rounded-lg font-semibold hover:bg-gray-900 shadow-lg"
+          >
+            Close Print View
+          </button>
+        </div>
+        <PrintView
+          studSize={selectedStudSizeData}
+          lubricant={selectedLubricantData}
+          torqueFtLbs={torqueFtLbs}
+          torqueNm={torqueNm}
+          clampLoad={clampLoad}
+          yieldPercent={yieldPercent}
+          source={torqueTable.source}
+          timestamp={timestamp}
+        />
+      </>
+    );
+  }
+
+  return (
+    <div className="max-w-7xl mx-auto space-y-6">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div className="space-y-6">
+          <InputsPanel
+            studSizes={studSizes}
+            lubricants={lubricants}
+            selectedStudSize={selectedStudSize}
+            selectedLubricant={selectedLubricant}
+            yieldPercent={yieldPercent}
+            onStudSizeChange={setSelectedStudSize}
+            onLubricantChange={setSelectedLubricant}
+            onYieldPercentChange={setYieldPercent}
+          />
+          <AssumptionsPanel />
+        </div>
+
+        <div className="space-y-6">
+          <ResultsPanel
+            torqueFtLbs={torqueFtLbs}
+            studSize={selectedStudSize}
+            lubricant={selectedLubricantData}
+            source={torqueTable.source}
+            yieldPercent={yieldPercent}
+            onCopyResults={handleCopyResults}
+            onPrint={() => setShowPrintView(true)}
+          />
+        </div>
+      </div>
+
+      <DataTablePanel
+        studSizes={studSizes}
+        lubricants={lubricants}
+        torqueTable={torqueTable}
+      />
+    </div>
+  );
+}

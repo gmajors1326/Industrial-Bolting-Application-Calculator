@@ -1,0 +1,120 @@
+{
+  "source": "legacy_card_seed_v1",
+  "studSizes": [
+    {
+      "key": "3/4",
+      "display": "3/4\"",
+      "description": "3/4 inch stud"
+    },
+    {
+      "key": "7/8",
+      "display": "7/8\"",
+      "description": "7/8 inch stud"
+    },
+    {
+      "key": "1",
+      "display": "1\"",
+      "description": "1 inch stud"
+    },
+    {
+      "key": "1-1/8",
+      "display": "1-1/8\"",
+      "description": "1-1/8 inch stud"
+    },
+    {
+      "key": "1-1/4",
+      "display": "1-1/4\"",
+      "description": "1-1/4 inch stud"
+    },
+    {
+      "key": "1-3/8",
+      "display": "1-3/8\"",
+      "description": "1-3/8 inch stud"
+    },
+    {
+      "key": "1-1/2",
+      "display": "1-1/2\"",
+      "description": "1-1/2 inch stud"
+    },
+    {
+      "key": "1-5/8",
+      "display": "1-5/8\"",
+      "description": "1-5/8 inch stud"
+    },
+    {
+      "key": "1-3/4",
+      "display": "1-3/4\"",
+      "description": "1-3/4 inch stud"
+    },
+    {
+      "key": "1-7/8",
+      "display": "1-7/8\"",
+      "description": "1-7/8 inch stud"
+    },
+    {
+      "key": "2",
+      "display": "2\"",
+      "description": "2 inch stud"
+    },
+    {
+      "key": "2-1/8",
+      "display": "2-1/8\"",
+      "description": "2-1/8 inch stud"
+    },
+    {
+      "key": "2-1/4",
+      "display": "2-1/4\"",
+      "description": "2-1/4 inch stud"
+    },
+    {
+      "key": "2-3/8",
+      "display": "2-3/8\"",
+      "description": "2-3/8 inch stud"
+    },
+    {
+      "key": "2-1/2",
+      "display": "2-1/2\"",
+      "description": "2-1/2 inch stud"
+    },
+    {
+      "key": "2-3/4",
+      "display": "2-3/4\"",
+      "description": "2-3/4 inch stud"
+    },
+    {
+      "key": "3",
+      "display": "3\"",
+      "description": "3 inch stud"
+    },
+    {
+      "key": "3-1/4",
+      "display": "3-1/4\"",
+      "description": "3-1/4 inch stud"
+    },
+    {
+      "key": "3-1/2",
+      "display": "3-1/2\"",
+      "description": "3-1/2 inch stud"
+    },
+    {
+      "key": "3-3/4",
+      "display": "3-3/4\"",
+      "description": "3-3/4 inch stud"
+    },
+    {
+      "key": "4",
+      "display": "4\"",
+      "description": "4 inch stud"
+    },
+    {
+      "key": "4-1/4",
+      "display": "4-1/4\"",
+      "description": "4-1/4 inch stud"
+    },
+    {
+      "key": "4-1/2",
+      "display": "4-1/2\"",
+      "description": "4-1/2 inch stud"
+    }
+  ]
+}

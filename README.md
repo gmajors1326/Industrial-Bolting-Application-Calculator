@@ -53,6 +53,30 @@ npm run build
 npm start
 ```
 
+## Deployment to Vercel
+
+This Next.js app is ready to deploy to Vercel with zero configuration.
+
+### Quick Deploy
+
+1. **Push your code to GitHub/GitLab**
+2. **Go to [vercel.com](https://vercel.com)** and sign in
+3. **Click "Add New..." → "Project"**
+4. **Import your repository**
+5. **Click "Deploy"** (settings are auto-detected)
+
+Vercel will automatically:
+- Detect Next.js framework
+- Configure build settings
+- Deploy to production
+- Provide a URL like `https://the-torq-king.vercel.app`
+
+### Automatic Updates
+
+Every push to your `main` branch triggers an automatic deployment.
+
+For detailed deployment instructions, see [DEPLOYMENT.md](./DEPLOYMENT.md).
+
 ## Updating Seed Data
 
 To update the seed data:

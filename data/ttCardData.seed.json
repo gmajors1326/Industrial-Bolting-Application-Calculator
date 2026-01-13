@@ -1,0 +1,978 @@
+{
+  "source": "tt_torque_card_verified_v1",
+  "meta": {
+    "brand": "Quinn Titan Tools",
+    "units": "imperial",
+    "studMaterial": "B7",
+    "yieldPercentDefault": 50,
+    "notes": "Data verified from TT torque card photos. Low Profile tool models. Includes all standard industrial heavy hex sizes. Torque values calculated using engineering relationships based on verified 1-1/4\" and 2-1/2\" data points."
+  },
+  "studSizes": {
+    "3/4\"": {
+      "nutAcrossFlats": {
+        "regularHex": "1-1/8\"",
+        "heavyHex": "1-1/4\""
+      },
+      "toolModel": "LP2/T1",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 106
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 130
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 149
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 163
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 149
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 172
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 216
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 282
+        }
+      },
+      "yieldPercent": 50
+    },
+    "7/8\"": {
+      "nutAcrossFlats": {
+        "regularHex": "1-5/16\"",
+        "heavyHex": "1-7/16\""
+      },
+      "toolModel": "LP3/T1",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 169
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 207
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 239
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 260
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 239
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 275
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 345
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 451
+        }
+      },
+      "yieldPercent": 50
+    },
+    "1\"": {
+      "nutAcrossFlats": {
+        "regularHex": "1-1/2\"",
+        "heavyHex": "1-5/8\""
+      },
+      "toolModel": "LP3/T2",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 254
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 311
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 359
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 391
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 359
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 413
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 518
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 677
+        }
+      },
+      "yieldPercent": 50
+    },
+    "1-1/8\"": {
+      "nutAcrossFlats": {
+        "regularHex": "1-11/16\"",
+        "heavyHex": "1-13/16\""
+      },
+      "toolModel": "LP4/T2",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 364
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 446
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 514
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 560
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 514
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 592
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 742
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 970
+        }
+      },
+      "yieldPercent": 50
+    },
+    "1-1/4\"": {
+      "nutAcrossFlats": {
+        "regularHex": "1-7/8\"",
+        "heavyHex": "2\""
+      },
+      "toolModel": "LP4/T2",
+      "yieldPercent": 50,
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 502
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 615
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 709
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 772
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 709
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 816
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 1023
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 1337
+        }
+      }
+    },
+    "1-3/8\"": {
+      "nutAcrossFlats": {
+        "regularHex": "2-1/16\"",
+        "heavyHex": "2-3/16\""
+      },
+      "toolModel": "LP5/T3",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 671
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 822
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 948
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 1032
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 948
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 1091
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 1368
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 1788
+        }
+      },
+      "yieldPercent": 50
+    },
+    "1-1/2\"": {
+      "nutAcrossFlats": {
+        "regularHex": "2-1/4\"",
+        "heavyHex": "2-3/8\""
+      },
+      "toolModel": "LP6/T4",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 875
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 1072
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 1236
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 1346
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 1236
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 1423
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 1784
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 2331
+        }
+      },
+      "yieldPercent": 50
+    },
+    "1-5/8\"": {
+      "nutAcrossFlats": {
+        "regularHex": "2-1/2\"",
+        "heavyHex": "2-5/8\""
+      },
+      "toolModel": "LP8/T5",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 1117
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 1369
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 1578
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 1718
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 1578
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 1816
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 2276
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 2975
+        }
+      },
+      "yieldPercent": 50
+    },
+    "1-3/4\"": {
+      "nutAcrossFlats": {
+        "regularHex": "2-3/4\"",
+        "heavyHex": "2-7/8\""
+      },
+      "toolModel": "LP10/T6",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 1400
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 1715
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 1978
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 2153
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 1978
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 2276
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 2854
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 3729
+        }
+      },
+      "yieldPercent": 50
+    },
+    "1-7/8\"": {
+      "nutAcrossFlats": {
+        "regularHex": "3\"",
+        "heavyHex": "3-1/8\""
+      },
+      "toolModel": "LP12/T7",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 1728
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 2157
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 2513
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 2752
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 2513
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 2918
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 3704
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 4894
+        }
+      },
+      "yieldPercent": 50
+    },
+    "2\"": {
+      "nutAcrossFlats": {
+        "regularHex": "3-1/8\"",
+        "heavyHex": "3-1/4\""
+      },
+      "toolModel": "LP12/T8",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 2104
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 2625
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 3060
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 3350
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 3060
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 3553
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 4509
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 5958
+        }
+      },
+      "yieldPercent": 50
+    },
+    "2-1/8\"": {
+      "nutAcrossFlats": {
+        "regularHex": "3-5/16\"",
+        "heavyHex": "3-7/16\""
+      },
+      "toolModel": "LP14/T9",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 2531
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 3159
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 3681
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 4030
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 3681
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 4274
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 5424
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 7168
+        }
+      },
+      "yieldPercent": 50
+    },
+    "2-1/4\"": {
+      "nutAcrossFlats": {
+        "regularHex": "3-1/2\"",
+        "heavyHex": "3-5/8\""
+      },
+      "toolModel": "LP14/T9",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 3013
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 3760
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 4382
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 4798
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 4382
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 5088
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 6457
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 8532
+        }
+      },
+      "yieldPercent": 50
+    },
+    "2-3/8\"": {
+      "nutAcrossFlats": {
+        "regularHex": "3-5/8\"",
+        "heavyHex": "3-3/4\""
+      },
+      "toolModel": "LP16/T10",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 3553
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 4434
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 5167
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 5657
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 5167
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 5999
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 7614
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 10061
+        }
+      },
+      "yieldPercent": 50
+    },
+    "2-1/2\"": {
+      "nutAcrossFlats": {
+        "regularHex": "3-3/4\"",
+        "heavyHex": "3-7/8\""
+      },
+      "toolModel": "LP16/T10",
+      "yieldPercent": 50,
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 4154
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 5184
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 6042
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 6615
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 6042
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 7015
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 8903
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 11764
+        }
+      }
+    },
+    "2-3/4\"": {
+      "nutAcrossFlats": {
+        "regularHex": "4-1/8\"",
+        "heavyHex": "4-1/4\""
+      },
+      "toolModel": "LP20/T12",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 5555
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 6932
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 8079
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 8846
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 8079
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 9380
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 11905
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 15731
+        }
+      },
+      "yieldPercent": 50
+    },
+    "3\"": {
+      "nutAcrossFlats": {
+        "regularHex": "4-1/2\"",
+        "heavyHex": "4-5/8\""
+      },
+      "toolModel": "LP24/T14",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 7242
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 9038
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 10534
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 11533
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 10534
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 12230
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 15522
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 20510
+        }
+      },
+      "yieldPercent": 50
+    },
+    "3-1/4\"": {
+      "nutAcrossFlats": {
+        "regularHex": "4-7/8\"",
+        "heavyHex": "5\""
+      },
+      "toolModel": "LP28/T16",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 9244
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 11536
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 13445
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 14720
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 13445
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 15610
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 19812
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 26178
+        }
+      },
+      "yieldPercent": 50
+    },
+    "3-1/2\"": {
+      "nutAcrossFlats": {
+        "regularHex": "5-1/4\"",
+        "heavyHex": "5-3/8\""
+      },
+      "toolModel": "LP32/T18",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 11587
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 14460
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 16853
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 18452
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 16853
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 19567
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 24834
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 32814
+        }
+      },
+      "yieldPercent": 50
+    },
+    "3-3/4\"": {
+      "nutAcrossFlats": {
+        "regularHex": "5-5/8\"",
+        "heavyHex": "5-3/4\""
+      },
+      "toolModel": "LP36/T20",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 14300
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 17845
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 20799
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 22771
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 20799
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 24148
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 30647
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 40496
+        }
+      },
+      "yieldPercent": 50
+    },
+    "4\"": {
+      "nutAcrossFlats": {
+        "regularHex": "6\"",
+        "heavyHex": "6-1/8\""
+      },
+      "toolModel": "LP40/T22",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 17409
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 21726
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 25322
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 27723
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 25322
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 29399
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 37312
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 49302
+        }
+      },
+      "yieldPercent": 50
+    },
+    "4-1/4\"": {
+      "nutAcrossFlats": {
+        "regularHex": "6-3/8\"",
+        "heavyHex": "6-1/2\""
+      },
+      "toolModel": "LP44/T24",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 20943
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 26136
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 30462
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 33351
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 30462
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 35368
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 44886
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 59311
+        }
+      },
+      "yieldPercent": 50
+    },
+    "4-1/2\"": {
+      "nutAcrossFlats": {
+        "regularHex": "6-3/4\"",
+        "heavyHex": "6-7/8\""
+      },
+      "toolModel": "LP48/T26",
+      "torquesByLubricant": {
+        "moly_paste": {
+          "f": 0.067,
+          "torqueFtLbs": 24930
+        },
+        "anti_seize": {
+          "f": 0.085,
+          "torqueFtLbs": 31112
+        },
+        "copper_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 36261
+        },
+        "nickel_anti_seize": {
+          "f": 0.11,
+          "torqueFtLbs": 39700
+        },
+        "copper_graphite_anti_seize": {
+          "f": 0.1,
+          "torqueFtLbs": 36261
+        },
+        "api_sa2": {
+          "f": 0.117,
+          "torqueFtLbs": 42101
+        },
+        "machine_oil": {
+          "f": 0.15,
+          "torqueFtLbs": 53431
+        },
+        "dry_steel_on_steel": {
+          "f": 0.4,
+          "torqueFtLbs": 70602
+        }
+      },
+      "yieldPercent": 50
+    }
+  }
+}
