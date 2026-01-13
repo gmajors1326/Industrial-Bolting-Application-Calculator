@@ -137,8 +137,8 @@ ASSUMPTIONS:
 
   return (
     <div className="max-w-7xl mx-auto space-y-6">
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="space-y-6">
+      <div className="flex flex-col lg:grid lg:grid-cols-2 gap-6">
+        <div className="space-y-6 order-1">
           <InputsPanel
             studSizes={studSizes}
             lubricants={lubricants}
@@ -149,10 +149,12 @@ ASSUMPTIONS:
             onLubricantChange={setSelectedLubricant}
             onYieldPercentChange={setYieldPercent}
           />
-          <AssumptionsPanel />
+          <div className="hidden lg:block">
+            <AssumptionsPanel />
+          </div>
         </div>
 
-        <div className="space-y-6">
+        <div className="space-y-6 order-2">
           <ResultsPanel
             torqueFtLbs={torqueFtLbs}
             studSize={selectedStudSize}
@@ -163,6 +165,10 @@ ASSUMPTIONS:
             onPrint={() => setShowPrintView(true)}
           />
         </div>
+      </div>
+
+      <div className="lg:hidden order-3">
+        <AssumptionsPanel />
       </div>
 
       <DataTablePanel
